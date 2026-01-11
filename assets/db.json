@@ -1,0 +1,26 @@
+{
+  "books": [
+    {
+      "id": "7f50",
+      "name": "Test",
+      "author": "Test",
+      "editor": "Test",
+      "year": 2020,
+      "read": false,
+      "favorite": false,
+      "rating": 5,
+      "theme": "Test"
+    },
+    {
+      "id": "184d",
+      "name": "Atomic habits",
+      "author": "Test",
+      "editor": "Test",
+      "year": 2021,
+      "read": true,
+      "favorite": true,
+      "rating": 5,
+      "theme": null
+    }
+  ]
+}
